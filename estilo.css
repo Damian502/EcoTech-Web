@@ -1,0 +1,56 @@
+/* Selector por tipo */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Selector por clase */
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #006400;
+    overflow: hidden;
+}
+
+.menu li {
+    float: left;
+}
+
+.menu li a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.menu li a:hover {
+    background-color: #004d00;
+}
+
+.subtitulo {
+    color: #006400;
+    font-weight: bold;
+}
+
+.resaltar {
+    color: #d2691e;
+    font-weight: bold;
+}
+
+/* Selector por ID */
+#titulo-principal {
+    text-align: center;
+    background-color: #004d00;
+    color: white;
+    padding: 15px;
+}
+
+.producto {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+}
